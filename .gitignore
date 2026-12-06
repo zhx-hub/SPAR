@@ -1,0 +1,14 @@
+__pycache__/
+*.py[cod]
+.ipynb_checkpoints/
+.venv/
+work/
+outputs/
+configs/paths.local.yaml
+/goodwill
+/dwd
+/voc
+*.log
+.DS_Store
+
+/README-Copy*.md

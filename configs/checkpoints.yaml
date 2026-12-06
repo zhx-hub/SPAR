@@ -1,0 +1,27 @@
+goodwill:
+  path: checkpoints/goodwill_best_82.49.pt
+  sha256: eed861f0fd8f69325ac4d71933f6d72c79b9130587d66b7050f21b8a307701b5
+  storage_dtype: float16
+  inference_only: true
+dwd:
+  path: checkpoints/dwd_best_46.06.pt
+  sha256: 5fe59f8efb61f31246b1caab9b889d17dd6241d6573085266bc7eb364b76a2d0
+  storage_dtype: float16
+  inference_only: true
+voc:
+  path: checkpoints/voc_best_55.75.pt
+  sha256: 073b9426fa8add812242d134634515508371ac211b617b6a99d0baf17d385edd
+  storage_dtype: float16
+  inference_only: true
+stage1_goodwill:
+  path: checkpoints/stage1/goodwill.pt
+  sha256: a44e15eabd3f29c1bcde1fc0a0371c16b986bd8e3a15ecdd59910e3fd3b59f7b
+stage1_dwd:
+  path: checkpoints/stage1/dwd.pt
+  sha256: 7d8ada3ea0632b354ee20608bdc8e87306233a6f4674e0c082440b08b385baa4
+stage1_voc:
+  path: checkpoints/stage1/voc.pt
+  sha256: 9865a931481c591cbc7751b09b8a68bdbd3aa09ba18aff171e92e7506176cecc
+foundation:
+  path: checkpoints/rtdetr-l-coco.pt
+  sha256: 6de60b10d4bc566f00cda0f5b4d64afe4b66d48dc9695d2171effb7859d8e73f

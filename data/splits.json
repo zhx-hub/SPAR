@@ -1,0 +1,92 @@
+{
+  "goodwill": {
+    "source_train": {
+      "manifest": "data/manifests/goodwill/source_train.json.gz",
+      "images": 6153,
+      "manifest_sha256": "5770add430108e02346c6105b8086c2f641f2fb8c2ebfde2fff21f08663dc8cd",
+      "historical_manifest_sha256": "912510f976633bfd7b625056dba557797ae6919e5c0a998d8dc4dc160d8a7ea3"
+    },
+    "source_val": {
+      "manifest": "data/manifests/goodwill/source_val.json.gz",
+      "images": 1082,
+      "manifest_sha256": "cb45f3c80816fd1b641c9231598d4eb44b8b67ca5de00fa151a89b5a9f19cd89",
+      "historical_manifest_sha256": "1f1c73cffbde05ac857467efc9941940af2e3f5b3240556b9fe8aed14a0699a5"
+    },
+    "target_B": {
+      "manifest": "data/manifests/goodwill/target_B.json.gz",
+      "images": 1400,
+      "manifest_sha256": "d19bfd4835e7b881135c3a185dcfba726cd9665139a1ce5d98697fabe52e851a",
+      "historical_manifest_sha256": "e13e2b79af394aeb44e3d6e14e7fbf828c95413d0c1e465f483536695853b7e1"
+    }
+  },
+  "dwd": {
+    "source_train": {
+      "manifest": "data/manifests/dwd/source_train.json.gz",
+      "images": 19395,
+      "manifest_sha256": "8403e7517ee63f14b96a8220451393a4e188b843178c2ddb30b48427d4f560d4",
+      "historical_manifest_sha256": "b7cd2d7f5124f8d15bbdf12c2641b5d64ef914db973a75246d98c5d8eae3e822"
+    },
+    "source_val": {
+      "manifest": "data/manifests/dwd/source_val.json.gz",
+      "images": 8312,
+      "manifest_sha256": "085b141c55cc62d131a5cdf38191e8b988c4e51d81c9aa9bc3030c851afe9b1c",
+      "historical_manifest_sha256": "71a2fb552558cff0d398c222700ae187bfdf03eb4abf7063198b2576c6fa4dbd"
+    },
+    "night_clear": {
+      "manifest": "data/manifests/dwd/night_clear.json.gz",
+      "images": 26158,
+      "manifest_sha256": "aaa7a9c7d96189a3df1debaf52bba07a167582c87ccaa55e68bec40076740a80",
+      "historical_manifest_sha256": "e0df897e4289d505685c03b1cc6039ab5b6d26d39144f7173751479d4bfff37c"
+    },
+    "dusk_rainy": {
+      "manifest": "data/manifests/dwd/dusk_rainy.json.gz",
+      "images": 3501,
+      "manifest_sha256": "fe7f3e2412863460eec33c7f2c1062114004f0ff0f441d28d823e670ed38217b",
+      "historical_manifest_sha256": "0c515ff71c3e390b6ea3d09f436233d9e5385e8e05877e6e8998a4c02c412b42"
+    },
+    "night_rainy": {
+      "manifest": "data/manifests/dwd/night_rainy.json.gz",
+      "images": 2494,
+      "manifest_sha256": "af6e1a448bce0b70021ac44e01190d724d1648f2e22f59e6ab5af6f011326b6e",
+      "historical_manifest_sha256": "e0bbd66674a202023aca80df92275d345a7827cdd63e9bdc67ab829df96c8cea"
+    },
+    "day_foggy": {
+      "manifest": "data/manifests/dwd/day_foggy.json.gz",
+      "images": 3775,
+      "manifest_sha256": "1d4baa826b2c359963faa913133675574f5226288d5da95b5df4af159361a6c4",
+      "historical_manifest_sha256": "a925af90653f49c3736a12721bea8ea78f166f1eab28c6cb50558d6050020af5"
+    }
+  },
+  "voc": {
+    "source_train": {
+      "manifest": "data/manifests/voc/source_train.json.gz",
+      "images": 16551,
+      "manifest_sha256": "ccd1332e4546fb409e32c6ca11a7ab61ac62f3256a467d238f8d8e2dd399061c",
+      "historical_manifest_sha256": "403978aedbab74d53842312d0f7695bf358bf519e95f1375436d395ba7483fc4"
+    },
+    "source_val": {
+      "manifest": "data/manifests/voc/source_val.json.gz",
+      "images": 4952,
+      "manifest_sha256": "3f9dc1cf5f72d48deeac093a6afb483d4b17ec8b04992454b7373454ddd8ee8b",
+      "historical_manifest_sha256": "36f3bf6cd899a0acfc1bcf86e44596fed76bd87d80d484ae4e27afceb7c9bc14"
+    },
+    "clipart": {
+      "manifest": "data/manifests/voc/clipart.json.gz",
+      "images": 1000,
+      "manifest_sha256": "70fae0ca2271f4655868e3bf6a745a15b2b2c87bacaefc474c9740fc13781919",
+      "historical_manifest_sha256": "b2154aeff0ed774b0199e3ccad2101f0274c80941797a30c165df73f33f843fa"
+    },
+    "watercolor": {
+      "manifest": "data/manifests/voc/watercolor.json.gz",
+      "images": 1000,
+      "manifest_sha256": "49b3d188a024484a444f013fbe57e5c90830e5217fe18587264a8a357003832d",
+      "historical_manifest_sha256": "f3c080202fcd65f4f223d982d3dcfdeaa6442067c53a3d74907d2bfe3c331e3f"
+    },
+    "comic": {
+      "manifest": "data/manifests/voc/comic.json.gz",
+      "images": 1000,
+      "manifest_sha256": "5a650632d825884f60e5589286228a19a125a38cb44b6c527bbf338bc8dcad0e",
+      "historical_manifest_sha256": "a5b4e1eabe44b29cc0965ed22948fdc03da6b6243a42794566ba68db01e3f32f"
+    }
+  }
+}
